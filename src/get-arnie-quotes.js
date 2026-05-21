@@ -1,4 +1,4 @@
-const { httpGet } = require("./mock-http-interface");
+const { httpGet } = require('./mock-http-interface');
 
 /**
  * Fetches Arnie quotes from the provided URLs
