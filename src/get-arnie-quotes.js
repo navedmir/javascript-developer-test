@@ -7,7 +7,7 @@ const { httpGet } = require('./mock-http-interface');
  */
 const getArnieQuotes = async (urls) => {
   return Promise.all(
-    urls.map(async (url) => {
+    urls.map(async url => {
       try {
         const { status, body } = await httpGet(url);
         const { message } = JSON.parse(body);
